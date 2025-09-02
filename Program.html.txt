@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html>
+    <head>
+        <title>Program</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body{
+                 background-color: rgb(50,50,50);
+            }
+            .program{
+                border:solid 2px white;
+                border-collapse: collapse;
+                padding:5px;
+                text-align: center;
+                background-color: black;
+                color: white;
+            }
+            .program :hover{
+                border:solid 2px black;
+                background-color: white;
+                color: black;
+            }
+            #reset{
+                color: white;
+                background-color: black;
+                padding:10px;
+            }
+        </style>
+    </head>
+    <body>
+        <form>
+        <table class="program">
+            <tr>
+                <th class="program">   </th>
+                <th class="program">MON</th>
+                <th class="program">TUE</th>
+                <th class="program">WED</th>
+                <th class="program">THU</th>
+                <th class="program">FRI</th>
+            </tr>
+            <tr>
+                <td class="program">ALL</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>                
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                
+            </tr>
+            <tr>
+                <td class="program">Jump</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">Push-ups</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">Biceps</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">Abdomen</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">Run</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">Math</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                    <td class="program">Code</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">English</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">German</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">French</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">LSAT</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+            <tr>
+                <td class="program">PRIVACY</td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+                <td class="program"><input type="checkbox"></td>
+            </tr>
+        </table>
+            <br>
+            <input type="reset">
+            </form>
+        <script>
+
+        </script>
+    </body>
+</html>
